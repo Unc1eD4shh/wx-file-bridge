@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wx-file-bridge"
+version = "0.1.0"
+description = "Model-agnostic, file-based WeChat iLink Bot bridge — connect any AI agent or script via local JSON inbox/outbox"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pycryptodome>=3.19"]
+
+[project.optional-dependencies]
+qr = ["qrcode>=7.4"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+wx-file-bridge = "ilink_file_bridge.cli:main"
+
+[tool.setuptools]
+packages = ["ilink_file_bridge"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

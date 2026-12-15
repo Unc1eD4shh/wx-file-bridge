@@ -1,0 +1,14 @@
+wx-file-bridge
+Copyright (c) 2026 wx-file-bridge contributors
+Licensed under the MIT License (see LICENSE).
+
+Unofficial project. Not affiliated with, endorsed by, or sponsored by
+Tencent or WeChat. "WeChat" is a trademark of Tencent.
+
+Protocol attribution:
+The iLink Bot wire format implemented here follows the public
+@tencent-weixin/openclaw-weixin implementation
+(https://www.npmjs.com/package/@tencent-weixin/openclaw-weixin),
+MIT License, Copyright (c) Tencent. This project is an independent
+reimplementation of that wire format and does not include Tencent's
+code.
